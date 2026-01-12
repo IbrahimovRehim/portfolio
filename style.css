@@ -489,48 +489,18 @@ section{
 }
 /*Technologies and skills END */
 
-/*Contact START*/
-.contact{
-    background-color:var(--second-bg-color);
-}
-.contact form{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 3rem;
-    margin: 5rem auto;
-    text-align: center;
-}
-.contact form .input-box{
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-.contact form .input-box input,
-.contact form textarea{
-    width: 100%;
-    padding: 2.5rem;
-    font-size: 1.8rem;
-    color: var(--text-color);
-    background-color: var(--second-bg-color);
-    border-radius: 2rem;
-    border: 2px solid var(--main-color);
-    margin: 1.5rem 0;
-    resize: none;
-}
-/*Contact END*/
-
 /*FOOTER START*/
 .footer{
     position: relative;
     bottom: 0;
     width: 100%;
     padding: 40px 0;
-    background-color: var(--bg-color);
+    background-color: var(--second-bg-color);
 }
 .footer .social{
     text-align: center;
     padding-bottom: 25px;
+    padding-top: 25px;
     color: var(--main-color);
 }
 .footer .social a{
@@ -580,6 +550,7 @@ section{
     font-size: 16px;
 }
 /*FOOTER END*/
+
 /*MEDIA QUERIES START*/
 @media (max-width: 1285px) {
     html{
